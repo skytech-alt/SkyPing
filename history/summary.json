@@ -4,16 +4,16 @@
     "url": "https://www.gosuslugi.ru",
     "icon": "https://icons.duckduckgo.com/ip3/www.gosuslugi.ru.ico",
     "slug": "gosuslugi",
-    "status": "up",
-    "uptime": "55.17%",
-    "uptimeDay": "84.97%",
-    "uptimeWeek": "55.78%",
-    "uptimeMonth": "56.48%",
-    "uptimeYear": "55.17%",
+    "status": "down",
+    "uptime": "55.28%",
+    "uptimeDay": "84.84%",
+    "uptimeWeek": "55.76%",
+    "uptimeMonth": "56.63%",
+    "uptimeYear": "55.28%",
     "time": 1931,
     "timeDay": 2126,
-    "timeWeek": 1846,
-    "timeMonth": 1801,
+    "timeWeek": 1833,
+    "timeMonth": 1791,
     "timeYear": 1931,
     "dailyMinutesDown": {
       "2026-10-29": 136,
@@ -72,7 +72,8 @@
       "2026-12-24": 701,
       "2026-12-23": 806,
       "2026-12-25": 723,
-      "2026-12-26": 216
+      "2026-12-26": 216,
+      "2026-12-27": 2
     }
   },
   {
@@ -88,7 +89,7 @@
     "uptimeYear": "100.00%",
     "time": 1931,
     "timeDay": 1960,
-    "timeWeek": 2066,
+    "timeWeek": 2093,
     "timeMonth": 2028,
     "timeYear": 1931,
     "dailyMinutesDown": {}
@@ -110,7 +111,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 1353,
+      "2026-12-27": 118,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -188,7 +190,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 1353,
+      "2026-12-27": 118,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -262,7 +265,7 @@
     "uptimeYear": "100.00%",
     "time": 284,
     "timeDay": 330,
-    "timeWeek": 341,
+    "timeWeek": 363,
     "timeMonth": 296,
     "timeYear": 284,
     "dailyMinutesDown": {}
@@ -280,7 +283,7 @@
     "uptimeYear": "100.00%",
     "time": 512,
     "timeDay": 425,
-    "timeWeek": 429,
+    "timeWeek": 460,
     "timeMonth": 467,
     "timeYear": 512,
     "dailyMinutesDown": {}
@@ -298,7 +301,7 @@
     "uptimeYear": "100.00%",
     "time": 281,
     "timeDay": 274,
-    "timeWeek": 279,
+    "timeWeek": 294,
     "timeMonth": 248,
     "timeYear": 281,
     "dailyMinutesDown": {}
@@ -316,7 +319,7 @@
     "uptimeYear": "0.18%",
     "time": 45,
     "timeDay": 34,
-    "timeWeek": 36,
+    "timeWeek": 37,
     "timeMonth": 35,
     "timeYear": 45,
     "dailyMinutesDown": {
@@ -330,7 +333,8 @@
       "2026-10-31": 1440,
       "2026-10-30": 1440,
       "2026-10-29": 257,
-      "2026-12-26": 1353,
+      "2026-12-27": 118,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
